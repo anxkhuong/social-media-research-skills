@@ -1,0 +1,42 @@
+{
+  "industry": "Ong/phu tung nhua xay dung (PVC-U, PPR, HDPE) - Viet Nam",
+  "own_pages": [
+    {
+      "platform": "facebook",
+      "slug": "binhminhviet-vn",
+      "name": "Tap Doan Binh Minh Viet (BVG)",
+      "url": "https://www.facebook.com/binhminhviet.vn",
+      "role": "own"
+    },
+    {
+      "platform": "tiktok",
+      "slug": "tapdoan.binhminhviet",
+      "name": "Tap doan Binh Minh Viet",
+      "url": "https://www.tiktok.com/@tapdoan.binhminhviet",
+      "role": "own"
+    }
+  ],
+  "competitors": [
+    {
+      "platform": "facebook",
+      "slug": "nhuabinhminh-bmp",
+      "name": "Nhua Binh Minh (BMP)",
+      "url": "https://www.facebook.com/binhminhplastic",
+      "note": "Khong lien quan Tap Doan Binh Minh Viet du ten giong nhau. Market leader: 27% thi phan toan quoc, 50% thi phan mien Nam (nguon: ACBS BMP Initiation 2025).",
+      "verified": true
+    },
+    {
+      "platform": "facebook",
+      "slug": "nhuatienphong-ntp",
+      "name": "Nhua Tien Phong (NTP)",
+      "url": "https://www.facebook.com/NhuaTienPhong",
+      "note": "Dan dau mien Bac, dang mo rong thi truong (Vietstock Q2/2026 loi nhuan ky luc).",
+      "verified": true
+    }
+  ],
+  "candidates_not_yet_added": [
+    "DNP Holding / Nhua Dong Nai (HDPE, chua xac dinh duoc fanpage chinh thuc)",
+    "DEKKO Group (PPR/uPVC/HDPE, chua xac dinh duoc fanpage chinh thuc, can tim qua website chinh thuc)",
+    "Nhua Dat Hoa (uPVC/HDPE/PPR, chua tim fanpage)"
+  ]
+}

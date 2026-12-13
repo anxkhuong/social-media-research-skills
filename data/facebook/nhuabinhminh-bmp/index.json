@@ -1,0 +1,14 @@
+{
+  "page_slug": "nhuabinhminh-bmp",
+  "runs": [
+    {
+      "date": "2026-12-13",
+      "followers": 55268,
+      "posts_analyzed": 21,
+      "avg_engagement": 167.6,
+      "processed_csv": "data/facebook/nhuabinhminh-bmp/processed/posts_2026-12-13.csv",
+      "summary_json": "data/facebook/nhuabinhminh-bmp/processed/summary_2026-12-13.json"
+    }
+  ],
+  "page_name": "NHỰA BÌNH MINH"
+}

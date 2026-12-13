@@ -1,0 +1,82 @@
+{
+  "page_slug": "nhuabinhminh-bmp",
+  "page_name": "NHỰA BÌNH MINH",
+  "date": "2026-12-13",
+  "followers": 55268,
+  "posts_analyzed": 21,
+  "avg_engagement": 167.6,
+  "avg_engagement_rate_pct": 0.3032,
+  "top_posts": [
+    {
+      "post_id": "1801954881338561",
+      "url": "https://www.facebook.com/binhminhplastic/posts/pfbid0qenS89GaBqRia6Uw7jMNxYvmkBj92cvj8smmeASNHxqZLjrJuBo5ALFd9PbGfLbEl",
+      "format": "text",
+      "total_engagement": 400,
+      "likes": 394,
+      "comments": 3,
+      "shares": 3,
+      "text_excerpt": "HÀNH TRÌNH 50 NĂM NHỰA BÌNH MINH BỨT PHÁ QUY MÔ SONG HÀNH CÙNG HẠ TẦNG ĐẤT NƯỚC 🏙️ Từ những khu dân cư đơn sơ đến các th"
+    },
+    {
+      "post_id": "1801195651414484",
+      "url": "https://www.facebook.com/binhminhplastic/posts/pfbid02SHbTS1s4cy2BCju2yGXrvCg3nh5bPQUZ8AjDhWRWUWgL19TWigEwvU9wzXB3o93Wl",
+      "format": "text",
+      "total_engagement": 382,
+      "likes": 369,
+      "comments": 3,
+      "shares": 10,
+      "text_excerpt": "50 NĂM: PHÍA SAU NHỮNG CÔNG TRÌNH BIỂU TƯỢNG LÀ MỘT DẤU ẤN BỀN BỈ  Có những công trình biểu tượng tạo dấu ấn cho cả thàn"
+    },
+    {
+      "post_id": "1792864785580904",
+      "url": "https://www.facebook.com/reel/1653772953428907/",
+      "format": "video_reel",
+      "total_engagement": 291,
+      "likes": 243,
+      "comments": 14,
+      "shares": 34,
+      "text_excerpt": "Kính mời Quý khách hàng và Quý đối tác cùng theo dõi phóng sự về Hội nghị Hệ thống phân phối Nhựa Bình Minh 2026 tại Đà "
+    }
+  ],
+  "by_format": [
+    {
+      "format": "multi_photo",
+      "mean": 170.5,
+      "count": 6
+    },
+    {
+      "format": "text",
+      "mean": 159.4,
+      "count": 10
+    },
+    {
+      "format": "video_reel",
+      "mean": 180.4,
+      "count": 5
+    }
+  ],
+  "by_hour": {
+    "10": 400.0,
+    "17": 279.0,
+    "20": 260.0,
+    "19": 206.2,
+    "11": 195.0,
+    "18": 152.0,
+    "15": 148.0,
+    "8": 136.7,
+    "9": 106.0,
+    "16": 100.0,
+    "7": 80.5,
+    "12": 66.0,
+    "13": 63.0
+  },
+  "by_weekday": {
+    "Thu Nam": 336.5,
+    "Thu Sau": 276.0,
+    "Thu Ba": 172.7,
+    "Thu Hai": 145.3,
+    "Thu Bay": 141.7,
+    "Thu Tu": 117.2,
+    "Chu Nhat": 21.0
+  }
+}

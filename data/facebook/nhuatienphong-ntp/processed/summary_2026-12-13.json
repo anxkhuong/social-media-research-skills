@@ -1,0 +1,83 @@
+{
+  "page_slug": "nhuatienphong-ntp",
+  "page_name": "Nhựa Tiền Phong - Tienphong Plastic",
+  "date": "2026-12-13",
+  "followers": 48134,
+  "posts_analyzed": 21,
+  "avg_engagement": 101.6,
+  "avg_engagement_rate_pct": 0.211,
+  "top_posts": [
+    {
+      "post_id": "1479111847651565",
+      "url": "https://www.facebook.com/NhuaTienPhong/posts/pfbid0qrFYkfA1WURX9Z5dSypDn6jgDXZtzHtsdJUbndWnyHiDAD8cv98oMzm5ahFsb9c5l",
+      "format": "text",
+      "total_engagement": 184,
+      "likes": 169,
+      "comments": 6,
+      "shares": 9,
+      "text_excerpt": "[VNCG50 2026] NHỰA TIỀN PHONG ĐƯỢC VINH DANH TRONG TOP50 DOANH NGHIỆP TIÊN PHONG VỀ QUẢN TRỊ CÔNG TY  🌺 Tại Diễn đàn Thư"
+    },
+    {
+      "post_id": "1463976675831749",
+      "url": "https://www.facebook.com/NhuaTienPhong/posts/pfbid0QHiwkCzM3ycaQDxXYiGvHYbyA3HGPcjQgh4amkfLdzz4tkTnrbiF8hfG5LPTv7oRl",
+      "format": "multi_photo",
+      "total_engagement": 175,
+      "likes": 166,
+      "comments": 6,
+      "shares": 3,
+      "text_excerpt": "✨ BỮA CƠM CÔNG ĐOÀN NHỰA TIỀN PHONG 2026: CHUNG MỘT MÁI NHÀ - TRỌN NIỀM SẺ CHIA 🍀 Với mong muốn thắt chặt mối quan hệ gi"
+    },
+    {
+      "post_id": "1450338890528861",
+      "url": "https://www.facebook.com/NhuaTienPhong/posts/pfbid02u9hHuUfffbqWPMvFM1UWRJG9HGZ5yN3GRh8EESsLxFDgNiUydtLbAq7ZfVRGFHoTl",
+      "format": "multi_photo",
+      "total_engagement": 139,
+      "likes": 125,
+      "comments": 6,
+      "shares": 8,
+      "text_excerpt": "[KHAI MẠC KXC HAIPHONG EXPO 2026]   🎉 Sáng nay, ngày 06/11/2026 tại Cung Văn hóa Hữu nghị Việt Tiệp, Triển lãm Kiến trúc"
+    }
+  ],
+  "by_format": [
+    {
+      "format": "multi_photo",
+      "mean": 110.2,
+      "count": 14
+    },
+    {
+      "format": "text",
+      "mean": 81.2,
+      "count": 6
+    },
+    {
+      "format": "video_reel",
+      "mean": 103.0,
+      "count": 1
+    }
+  ],
+  "by_hour": {
+    "22": 175.0,
+    "14": 147.0,
+    "9": 135.0,
+    "15": 120.0,
+    "21": 113.0,
+    "19": 108.5,
+    "18": 103.7,
+    "17": 102.0,
+    "8": 91.5,
+    "16": 90.0,
+    "7": 84.0,
+    "11": 71.0,
+    "13": 65.0,
+    "20": 54.0
+  },
+  "by_weekday": {
+    "Chu Nhat": 125.5,
+    "Thu Tu": 113.0,
+    "Thu Nam": 105.0,
+    "Thu Sau": 105.0,
+    "Thu Ba": 84.0,
+    "Thu Hai": 76.5,
+    "Thu Bay": 71.5
+  }
+}
