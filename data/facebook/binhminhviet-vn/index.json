@@ -1,0 +1,14 @@
+{
+  "page_slug": "binhminhviet-vn",
+  "runs": [
+    {
+      "date": "2026-12-13",
+      "followers": 13729,
+      "posts_analyzed": 21,
+      "avg_engagement": 44.4,
+      "processed_csv": "data/facebook/binhminhviet-vn/processed/posts_2026-12-13.csv",
+      "summary_json": "data/facebook/binhminhviet-vn/processed/summary_2026-12-13.json"
+    }
+  ],
+  "page_name": "Tập Đoàn Bình Minh Việt"
+}

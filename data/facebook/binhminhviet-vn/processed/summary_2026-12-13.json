@@ -1,0 +1,81 @@
+{
+  "page_slug": "binhminhviet-vn",
+  "page_name": "Tập Đoàn Bình Minh Việt",
+  "date": "2026-12-13",
+  "followers": 13729,
+  "posts_analyzed": 21,
+  "avg_engagement": 44.4,
+  "avg_engagement_rate_pct": 0.3236,
+  "top_posts": [
+    {
+      "post_id": "122234490920049968",
+      "url": "https://www.facebook.com/binhminhviet.vn/posts/pfbid0B9z27qMRWkE5yC7Cno9ixNyfRASmN3WxTyvaZNvTEQ4V4kFgyfSqpZbHafVkGxf9l",
+      "format": "multi_photo",
+      "total_engagement": 126,
+      "likes": 113,
+      "comments": 6,
+      "shares": 7,
+      "text_excerpt": "VÌ MỘT ĐỒNG BẰNG SÔNG CỬU LONG PHÁT TRIỂN BỀN VỮNG🤝  Ngày 27/11/2026, tại TP. Cần Thơ, Diễn đàn quốc tế SDMD lần thứ III"
+    },
+    {
+      "post_id": "122231878586049968",
+      "url": "https://www.facebook.com/binhminhviet.vn/posts/pfbid026iuHXXonhaDah6EmPvYyUd4MPWJEN9UevrwJHyHi61mQVx7sUUNfkyPgZESRAq9Dl",
+      "format": "multi_photo",
+      "total_engagement": 75,
+      "likes": 67,
+      "comments": 0,
+      "shares": 8,
+      "text_excerpt": "💧HỘI THẢO ỐNG NHỰA BVG – DẪN NƯỚC SẠCH AN TOÀN✅  Ngày 31/10/2026, tại phường Sóc Trăng, thành phố Cần Thơ, HỘI THẢO ỐNG "
+    },
+    {
+      "post_id": "122231257064049968",
+      "url": "https://www.facebook.com/binhminhviet.vn/posts/pfbid02diPdg1MGtk486kVCcvcXWxrLSeep79UJX71qinST2JYPnkNVQoaQdoE6hXUH4Uu4l",
+      "format": "multi_photo",
+      "total_engagement": 70,
+      "likes": 55,
+      "comments": 2,
+      "shares": 13,
+      "text_excerpt": "🎮THỬ THÁCH CÙNG BeeVG, \"TAY NHANH MẮT TINH\" RINH QUÀ XINH NÀO!!!  500 anh em UAH-ers ơi! 🙌  Không khí tại không gian trư"
+    }
+  ],
+  "by_format": [
+    {
+      "format": "multi_photo",
+      "mean": 59.2,
+      "count": 9
+    },
+    {
+      "format": "text",
+      "mean": 31.0,
+      "count": 10
+    },
+    {
+      "format": "video_reel",
+      "mean": 45.0,
+      "count": 2
+    }
+  ],
+  "by_hour": {
+    "21": 126.0,
+    "17": 75.0,
+    "16": 47.5,
+    "18": 47.0,
+    "9": 42.0,
+    "15": 39.0,
+    "19": 37.5,
+    "12": 35.5,
+    "10": 34.0,
+    "0": 33.0,
+    "7": 30.0,
+    "1": 22.0
+  },
+  "by_weekday": {
+    "Thu Sau": 61.3,
+    "Thu Tu": 51.2,
+    "Thu Nam": 48.0,
+    "Thu Hai": 48.0,
+    "Thu Ba": 39.0,
+    "Thu Bay": 31.5,
+    "Chu Nhat": 25.0
+  }
+}
