@@ -1,0 +1,68 @@
+{
+  "handle": "ntp1960",
+  "nickname": "Nhựa Tiền Phong Official",
+  "date": "2026-12-13",
+  "followers": 3367,
+  "total_videos_on_profile": 254,
+  "total_hearts_all_time": 28500,
+  "videos_analyzed": 30,
+  "avg_plays": 16208.1,
+  "avg_engagement": 339.1,
+  "avg_engagement_rate_pct": 10.0703,
+  "avg_view_through_rate_pct": 3.2835,
+  "top_videos": [
+    {
+      "video_id": "7584466100306578696",
+      "url": "https://www.tiktok.com/@ntp1960/video/7584466100306578696",
+      "plays": 465627,
+      "likes": 8197,
+      "comments": 482,
+      "shares": 857,
+      "desc_excerpt": "✅Muốn giàu thì làm làm ống HDPE còn muốn làm ống #HDPE cỡ siêu khủng như thế này thì phải là Nhựa Tiền Phong.  #nhuatien"
+    },
+    {
+      "video_id": "7707551570572971265",
+      "url": "https://www.tiktok.com/@ntp1960/video/7707551570572971265",
+      "plays": 2201,
+      "likes": 52,
+      "comments": 1,
+      "shares": 9,
+      "desc_excerpt": "Giải #bongda Cúp Chuyên đề ANHP x NTP đã đến hồi kết thúc. Ngôi vương sẽ thuộc về ai? Để #nhuatienphong bật mí kết quả c"
+    },
+    {
+      "video_id": "7696017488450014485",
+      "url": "https://www.tiktok.com/@ntp1960/photo/7696017488450014485",
+      "plays": 1424,
+      "likes": 29,
+      "comments": 1,
+      "shares": 0,
+      "desc_excerpt": "#nhuatienphong xin cảm ơn những lời chúc tốt đẹp và những tình cảm trân quý từ chính quyền địa phương, các cơ quan, đơn "
+    }
+  ],
+  "by_hour": {
+    "21": 1926.0,
+    "11": 32.0,
+    "12": 30.0,
+    "19": 28.0,
+    "14": 26.7,
+    "22": 24.0,
+    "10": 24.0,
+    "18": 23.5,
+    "20": 22.0,
+    "8": 20.2,
+    "15": 18.0,
+    "9": 17.7,
+    "13": 17.5,
+    "7": 14.0,
+    "23": 11.0
+  },
+  "by_weekday": {
+    "Thu Ba": 1378.7,
+    "Thu Hai": 28.7,
+    "Thu Sau": 24.3,
+    "Chu Nhat": 24.0,
+    "Thu Nam": 18.2,
+    "Thu Tu": 17.5,
+    "Thu Bay": 6.0
+  }
+}

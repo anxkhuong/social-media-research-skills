@@ -1,0 +1,61 @@
+{
+  "handle": "nhuatienphongphianam",
+  "nickname": "Tiền Phong Nam",
+  "date": "2026-12-13",
+  "followers": 5998,
+  "total_videos_on_profile": 622,
+  "total_hearts_all_time": 28200,
+  "videos_analyzed": 30,
+  "avg_plays": 14602.0,
+  "avg_engagement": 57.1,
+  "avg_engagement_rate_pct": 0.952,
+  "avg_view_through_rate_pct": 5.3442,
+  "top_videos": [
+    {
+      "video_id": "7709487929827069236",
+      "url": "https://www.tiktok.com/@nhuatienphongphianam/video/7709487929827069236",
+      "plays": 61764,
+      "likes": 105,
+      "comments": 6,
+      "shares": 1,
+      "desc_excerpt": "Sinh viên Đại học Xây dựng Miền Trung bật mí gì sau Univers Tour?  Sau chương trình, các bạn có phát hiện gì thú vị? Từ "
+    },
+    {
+      "video_id": "7716167521073761588",
+      "url": "https://www.tiktok.com/@nhuatienphongphianam/video/7716167521073761588",
+      "plays": 59289,
+      "likes": 207,
+      "comments": 14,
+      "shares": 5,
+      "desc_excerpt": "Câu chuyện của Trần Lê Kim Phụng trong Hành trình Tiên Phong - Ươm Mầm Xanh | Tập 26  Sớm thiếu vắng bóng cha từ năm lên"
+    },
+    {
+      "video_id": "7711711102932913426",
+      "url": "https://www.tiktok.com/@nhuatienphongphianam/video/7711711102932913426",
+      "plays": 47223,
+      "likes": 104,
+      "comments": 21,
+      "shares": 7,
+      "desc_excerpt": "Lấy cảm hứng từ những chiếc xe rùa quen thuộc của người nông dân và xe đẩy bán hàng ngoài phố, Nguyễn Tuấn Kiệt và Nguyễ"
+    }
+  ],
+  "by_hour": {
+    "18": 92.0,
+    "21": 83.0,
+    "20": 62.0,
+    "19": 59.2,
+    "13": 51.0,
+    "22": 48.5,
+    "10": 33.0,
+    "8": 19.0
+  },
+  "by_weekday": {
+    "Chu Nhat": 80.2,
+    "Thu Ba": 68.2,
+    "Thu Sau": 64.8,
+    "Thu Tu": 62.0,
+    "Thu Bay": 41.7,
+    "Thu Hai": 34.0,
+    "Thu Nam": 28.2
+  }
+}

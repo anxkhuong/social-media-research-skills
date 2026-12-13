@@ -32,10 +32,41 @@
       "url": "https://www.facebook.com/NhuaTienPhong",
       "note": "Dan dau mien Bac, dang mo rong thi truong (Vietstock Q2/2026 loi nhuan ky luc).",
       "verified": true
+    },
+    {
+      "platform": "tiktok",
+      "slug": "ntp1960",
+      "name": "Nhua Tien Phong Official (TikTok)",
+      "url": "https://www.tiktok.com/@ntp1960",
+      "note": "Cung cap boi nguoi dung. Co video viral 465,627 play (meme ve kich thuoc ong HDPE sieu khung).",
+      "verified": true
+    },
+    {
+      "platform": "tiktok",
+      "slug": "nhuatienphongphianam",
+      "name": "Tien Phong Nam (TikTok)",
+      "url": "https://www.tiktok.com/@nhuatienphongphianam",
+      "note": "Cung cap boi nguoi dung. Kenh rieng cho khu vuc phia Nam, noi dung thien ve storytelling CSR (series Hanh trinh Tien Phong - Uom Mam Xanh).",
+      "verified": true
+    },
+    {
+      "platform": "facebook",
+      "slug": "nhuadongnai-dnp",
+      "name": "Nhua Dong Nai (DNP Holding)",
+      "url": "https://www.facebook.com/nhuadongnai",
+      "note": "Cung cap boi nguoi dung. Manh ve HDPE, quy mo follower nho hon BMP/NTP (5,307).",
+      "verified": true
+    },
+    {
+      "platform": "tiktok",
+      "slug": "nhuadongnaiofficial",
+      "name": "Nhua Dong Nai Official (TikTok)",
+      "url": "https://www.tiktok.com/@nhuadongnaiofficial",
+      "note": "Cung cap boi nguoi dung.",
+      "verified": true
     }
   ],
   "candidates_not_yet_added": [
-    "DNP Holding / Nhua Dong Nai (HDPE, chua xac dinh duoc fanpage chinh thuc)",
     "DEKKO Group (PPR/uPVC/HDPE, chua xac dinh duoc fanpage chinh thuc, can tim qua website chinh thuc)",
     "Nhua Dat Hoa (uPVC/HDPE/PPR, chua tim fanpage)"
   ]

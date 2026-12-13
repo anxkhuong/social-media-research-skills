@@ -1,0 +1,14 @@
+{
+  "page_slug": "nhuadongnai-dnp",
+  "runs": [
+    {
+      "date": "2026-12-13",
+      "followers": 5307,
+      "posts_analyzed": 21,
+      "avg_engagement": 21.6,
+      "processed_csv": "data/facebook/nhuadongnai-dnp/processed/posts_2026-12-13.csv",
+      "summary_json": "data/facebook/nhuadongnai-dnp/processed/summary_2026-12-13.json"
+    }
+  ],
+  "page_name": "Nhựa Đồng Nai"
+}

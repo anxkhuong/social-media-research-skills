@@ -1,0 +1,15 @@
+{
+  "handle": "nhuatienphongphianam",
+  "runs": [
+    {
+      "date": "2026-12-13",
+      "followers": 5998,
+      "videos_analyzed": 30,
+      "avg_plays": 14602.0,
+      "avg_engagement": 57.1,
+      "processed_csv": "data/tiktok/nhuatienphongphianam/processed/videos_2026-12-13.csv",
+      "summary_json": "data/tiktok/nhuatienphongphianam/processed/summary_2026-12-13.json"
+    }
+  ],
+  "nickname": "Tiền Phong Nam"
+}

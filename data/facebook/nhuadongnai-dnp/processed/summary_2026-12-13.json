@@ -1,0 +1,79 @@
+{
+  "page_slug": "nhuadongnai-dnp",
+  "page_name": "Nhựa Đồng Nai",
+  "date": "2026-12-13",
+  "followers": 5307,
+  "posts_analyzed": 21,
+  "avg_engagement": 21.6,
+  "avg_engagement_rate_pct": 0.4074,
+  "top_posts": [
+    {
+      "post_id": "1650768776835753",
+      "url": "https://www.facebook.com/nhuadongnai/posts/pfbid0VDXWYb8YbQqndtK7qg82Z99MAKmwMRNcoGQ7AFpXa6iJmT3Seae84grXGg92MfmEl",
+      "format": "multi_photo",
+      "total_engagement": 74,
+      "likes": 69,
+      "comments": 1,
+      "shares": 4,
+      "text_excerpt": "NHỰA ĐỒNG NAI TỰ HÀO TIẾP TỤC ĐƯỢC VINH DANH THƯƠNG HIỆU QUỐC GIA VIỆT NAM 2026  Tối 16/10/2026, tại Hà Nội, Lễ công bố "
+    },
+    {
+      "post_id": "1670541998191764",
+      "url": "https://www.facebook.com/reel/1116616448008466/",
+      "format": "video_reel",
+      "total_engagement": 71,
+      "likes": 61,
+      "comments": 2,
+      "shares": 8,
+      "text_excerpt": "KHÁM PHÁ KHO ỐNG HDPE NHỰA ĐỒNG NAI TẠI NHÀ MÁY 18HA DNP ĐẤT ĐỎ ✅  Hãy cùng khám phá kho ống HDPE Nhựa Đồng Nai, các sản"
+    },
+    {
+      "post_id": "1703296651582965",
+      "url": "https://www.facebook.com/nhuadongnai/posts/pfbid02C9GXuB6djFmpnqNPcvksyLwnLi35wdTmdDYw5E9aVQ89iuhxVgQP52XkkvyVikzl",
+      "format": "text",
+      "total_engagement": 51,
+      "likes": 47,
+      "comments": 4,
+      "shares": 0,
+      "text_excerpt": "📢 THÔNG BÁO LỊCH NGHỈ CHƯƠNG TRÌNH TEAMBUILDING NHỰA ĐỒNG NAI   Nhằm tạo cơ hội để tập thể CBNV cùng giao lưu, kết nối v"
+    }
+  ],
+  "by_format": [
+    {
+      "format": "multi_photo",
+      "mean": 25.2,
+      "count": 5
+    },
+    {
+      "format": "text",
+      "mean": 18.9,
+      "count": 11
+    },
+    {
+      "format": "video_reel",
+      "mean": 24.0,
+      "count": 5
+    }
+  ],
+  "by_hour": {
+    "11": 48.5,
+    "7": 39.0,
+    "19": 25.0,
+    "16": 23.5,
+    "15": 16.5,
+    "18": 16.0,
+    "13": 11.0,
+    "14": 9.7,
+    "8": 8.0,
+    "9": 8.0,
+    "10": 8.0
+  },
+  "by_weekday": {
+    "Thu Bay": 36.0,
+    "Thu Nam": 29.4,
+    "Thu Sau": 29.0,
+    "Thu Ba": 14.0,
+    "Thu Hai": 13.2,
+    "Thu Tu": 10.0
+  }
+}

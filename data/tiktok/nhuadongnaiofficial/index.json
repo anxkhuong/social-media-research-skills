@@ -1,0 +1,15 @@
+{
+  "handle": "nhuadongnaiofficial",
+  "runs": [
+    {
+      "date": "2026-12-13",
+      "followers": 2485,
+      "videos_analyzed": 29,
+      "avg_plays": 1694.7,
+      "avg_engagement": 17.2,
+      "processed_csv": "data/tiktok/nhuadongnaiofficial/processed/videos_2026-12-13.csv",
+      "summary_json": "data/tiktok/nhuadongnaiofficial/processed/summary_2026-12-13.json"
+    }
+  ],
+  "nickname": "Nhựa Đồng Nai Official"
+}

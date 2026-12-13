@@ -1,0 +1,15 @@
+{
+  "handle": "ntp1960",
+  "runs": [
+    {
+      "date": "2026-12-13",
+      "followers": 3367,
+      "videos_analyzed": 30,
+      "avg_plays": 16208.1,
+      "avg_engagement": 339.1,
+      "processed_csv": "data/tiktok/ntp1960/processed/videos_2026-12-13.csv",
+      "summary_json": "data/tiktok/ntp1960/processed/summary_2026-12-13.json"
+    }
+  ],
+  "nickname": "Nhựa Tiền Phong Official"
+}

@@ -1,0 +1,63 @@
+{
+  "handle": "nhuadongnaiofficial",
+  "nickname": "Nhựa Đồng Nai Official",
+  "date": "2026-12-13",
+  "followers": 2485,
+  "total_videos_on_profile": 79,
+  "total_hearts_all_time": 1511,
+  "videos_analyzed": 29,
+  "avg_plays": 1694.7,
+  "avg_engagement": 17.2,
+  "avg_engagement_rate_pct": 0.691,
+  "avg_view_through_rate_pct": 2.8816,
+  "top_videos": [
+    {
+      "video_id": "7666381003392355605",
+      "url": "https://www.tiktok.com/@nhuadongnaiofficial/video/7666381003392355605",
+      "plays": 11425,
+      "likes": 20,
+      "comments": 1,
+      "shares": 3,
+      "desc_excerpt": "KHÁM PHÁ NHÀ MÁY MỚI CỦA NHỰA ĐỒNG NAI Đánh dấu bước tiến chiến lược trong hành trình khẳng định và tiếp nối thương hiệu"
+    },
+    {
+      "video_id": "7696341843348360500",
+      "url": "https://www.tiktok.com/@nhuadongnaiofficial/video/7696341843348360500",
+      "plays": 8487,
+      "likes": 6,
+      "comments": 0,
+      "shares": 1,
+      "desc_excerpt": "HÀNH TRÌNH 50 NĂM PHỤNG SỰ NHỰA ĐỒNG NAI Từ nhà máy đầu tiên năm 1976 tại Biên Hòa, Đồng Nai đến nhà máy 18ha tại TP. Hồ"
+    },
+    {
+      "video_id": "7694148866123304193",
+      "url": "https://www.tiktok.com/@nhuadongnaiofficial/video/7694148866123304193",
+      "plays": 7753,
+      "likes": 12,
+      "comments": 0,
+      "shares": 0,
+      "desc_excerpt": "[SERIES MASTER OF WATER PIPES]: KHÓ CHỊU VÌ MÙI HÔI TỪ CỐNG NHÀ TẮM BỐC NGƯỢC LÊN, HAY NƯỚC THOÁT CHẬM KHIẾN SÀN LÚC NÀO"
+    }
+  ],
+  "by_hour": {
+    "16": 64.4,
+    "10": 26.7,
+    "15": 12.5,
+    "11": 8.5,
+    "9": 4.5,
+    "19": 4.4,
+    "12": 4.0,
+    "13": 3.0,
+    "20": 3.0,
+    "21": 1.5,
+    "17": 1.3
+  },
+  "by_weekday": {
+    "Thu Ba": 59.5,
+    "Thu Tu": 17.0,
+    "Thu Sau": 11.1,
+    "Thu Bay": 9.0,
+    "Thu Nam": 5.5,
+    "Thu Hai": 1.0
+  }
+}

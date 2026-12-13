@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-13",
+  "platform": "tiktok",
+  "method": "ScrapeCreators /v1/tiktok/search/keyword",
+  "keywords_scanned": ["ống nhựa HDPE", "ống PVC", "thợ nước"],
+  "notable_patterns": [
+    {
+      "pattern": "Factory / production-line \"oddly satisfying\" footage",
+      "example_plays": 2455116,
+      "example_desc": "Dong ong nhua lien tuc chay ra tu may - #StartUpSaga",
+      "insight": "Video quay can canh day chuyen san xuat ong nhua chay lien tuc dat vai trieu view du khong co KOL, khong ban hang truc tiep. BVG va cac doi thu (tru NTP1960 voi 1 video) chua khai thac dinh dang nay."
+    },
+    {
+      "pattern": "Plumber tips / tricks (\"meo tho sua ong nuoc\")",
+      "example_plays": 589482,
+      "example_desc": "MEO HAY CUA THO SUA CHUA ONG NUOC - KY THUAT THONG MINH",
+      "insight": "Content dang 'how-to/hack' cho nguoi lam nghe (tho, nha thau) dat view rat cao. Day chinh la doi tuong khach hang B2B muc tieu cua BVG nhung BVG chua lam dang nay."
+    },
+    {
+      "pattern": "Educational comparison (\"khi nao dung ong PVC/PPR/HDPE\")",
+      "example_plays": 20892,
+      "example_desc": "KHI NAO NEN DUNG ONG PVC - PPR - HDPE? Ban dang xay nha ma chua biet chon loai ong nao",
+      "insight": "Noi dung giao duc lua chon san pham dung nhu khoang trong noi dung da xac dinh o bao cao truoc (BVG 100% content la push, 0% la pull/giao duc)."
+    },
+    {
+      "pattern": "NTP viral giant-pipe meme hook",
+      "example_plays": 465627,
+      "example_desc": "Muon giau thi lam ong HDPE con muon lam ong co sieu khung nhu the nay thi phai la Nhua Tien Phong",
+      "insight": "Hook hai huoc, tu hao ve kich thuoc san pham khung, khong noi ve ky thuat kho hieu. Day la bai viral nhat trong toan bo du lieu quet (ca BVG va doi thu)."
+    }
+  ],
+  "note": "Du lieu tham khao de tim content gap / hook, khong phai benchmark so sanh truc tiep (khong gan voi 1 page cu the)."
+}
