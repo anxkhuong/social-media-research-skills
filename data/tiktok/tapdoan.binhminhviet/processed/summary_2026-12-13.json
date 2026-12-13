@@ -1,0 +1,68 @@
+{
+  "handle": "tapdoan.binhminhviet",
+  "nickname": "Tập đoàn Bình Minh Việt",
+  "date": "2026-12-13",
+  "followers": 361,
+  "total_videos_on_profile": 49,
+  "total_hearts_all_time": 3336,
+  "videos_analyzed": 29,
+  "avg_plays": 1915.6,
+  "avg_engagement": 95.2,
+  "avg_engagement_rate_pct": 26.3635,
+  "avg_view_through_rate_pct": 3.2263,
+  "top_videos": [
+    {
+      "video_id": "7600012885447757072",
+      "url": "https://www.tiktok.com/@tapdoan.binhminhviet/video/7600012885447757072",
+      "plays": 9923,
+      "likes": 50,
+      "comments": 1,
+      "shares": 4,
+      "desc_excerpt": "#BVGseries Một ngày làm việc của KCS - BVG Tập đoàn Bình Minh Việt #pvcpipe #hdpe #ppr"
+    },
+    {
+      "video_id": "7650823632205237505",
+      "url": "https://www.tiktok.com/@tapdoan.binhminhviet/video/7650823632205237505",
+      "plays": 8996,
+      "likes": 654,
+      "comments": 0,
+      "shares": 10,
+      "desc_excerpt": "Buổi đào tạo kỹ năng cho nhân viên của Tập đoàn Bình Minh Việt thì có gì?  #BVG #TapDoanBinhMinhViet #daotaokynang #dila"
+    },
+    {
+      "video_id": "7640645112225139984",
+      "url": "https://www.tiktok.com/@tapdoan.binhminhviet/video/7640645112225139984",
+      "plays": 7677,
+      "likes": 643,
+      "comments": 0,
+      "shares": 1,
+      "desc_excerpt": "HỘI THẢO ỨNG DỤNG VẬT LIỆU PVC-O: BƯỚC TIẾN MỚI CHO HẠ TẦNG CẤP THOÁT NƯỚC VIỆT NAM.  Sáng ngày 30/03/2026, tại TP. Bến "
+    }
+  ],
+  "by_hour": {
+    "22": 870.0,
+    "7": 329.5,
+    "17": 238.0,
+    "23": 43.0,
+    "15": 34.5,
+    "18": 32.0,
+    "16": 31.0,
+    "8": 27.0,
+    "19": 24.0,
+    "9": 18.3,
+    "4": 17.0,
+    "21": 13.0,
+    "14": 11.0,
+    "20": 10.5,
+    "13": 8.0
+  },
+  "by_weekday": {
+    "Thu Hai": 439.5,
+    "Chu Nhat": 335.5,
+    "Thu Bay": 101.7,
+    "Thu Ba": 26.5,
+    "Thu Tu": 16.2,
+    "Thu Sau": 12.0,
+    "Thu Nam": 11.8
+  }
+}

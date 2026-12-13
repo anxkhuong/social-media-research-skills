@@ -1,0 +1,15 @@
+{
+  "handle": "tapdoan.binhminhviet",
+  "runs": [
+    {
+      "date": "2026-12-13",
+      "followers": 361,
+      "videos_analyzed": 29,
+      "avg_plays": 1915.6,
+      "avg_engagement": 95.2,
+      "processed_csv": "data/tiktok/tapdoan.binhminhviet/processed/videos_2026-12-13.csv",
+      "summary_json": "data/tiktok/tapdoan.binhminhviet/processed/summary_2026-12-13.json"
+    }
+  ],
+  "nickname": "Tập đoàn Bình Minh Việt"
+}
