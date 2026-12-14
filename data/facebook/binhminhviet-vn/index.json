@@ -10,5 +10,14 @@
       "summary_json": "data/facebook/binhminhviet-vn/processed/summary_2026-12-13.json"
     }
   ],
-  "page_name": "Tập Đoàn Bình Minh Việt"
+  "page_name": "Tập Đoàn Bình Minh Việt",
+  "official_insights_runs": [
+    {
+      "period": "2026-11-14_to_2026-12-13",
+      "source": "Meta Business Suite (user-provided, owner-only metrics)",
+      "raw": "data/facebook/binhminhviet-vn/official-insights/raw/meta_insights_2026-11-14_to_2026-12-13.json",
+      "processed_summary": "data/facebook/binhminhviet-vn/official-insights/processed/summary_2026-11-14_to_2026-12-13.json",
+      "processed_posts": "data/facebook/binhminhviet-vn/official-insights/processed/posts_2026-11-14_to_2026-12-13.csv"
+    }
+  ]
 }

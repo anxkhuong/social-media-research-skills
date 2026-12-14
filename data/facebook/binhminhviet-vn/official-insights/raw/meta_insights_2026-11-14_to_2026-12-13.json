@@ -1,0 +1,71 @@
+{
+  "source": "Meta Business Suite - user pasted screenshot data (not API)",
+  "page": "binhminhviet-vn",
+  "period_start": "2026-11-14",
+  "period_end": "2026-12-13",
+  "captured_at": "2026-12-14",
+  "overview": {
+    "views": 50265,
+    "views_change_pct": 39,
+    "views_3sec": 404,
+    "views_3sec_change_pct": -80,
+    "views_1min": 22,
+    "views_1min_change_pct": -39,
+    "watch_time": "3h11m",
+    "watch_time_change_pct": -74,
+    "engagement": 3744,
+    "engagement_change_pct": 23,
+    "engagement_note": "Dashboard home page showed engagement=0 (-100%), conflicting with detail page; using detail page value 3744",
+    "visits": 1805,
+    "visits_change_pct": -24,
+    "new_followers": 27,
+    "new_followers_change_pct": -71,
+    "unfollows": 55,
+    "total_followers": 13730,
+    "net_follower_change": -28,
+    "earnings_usd": 0
+  },
+  "viewer_breakdown": {
+    "not_following_pct": 81.3,
+    "following_pct": 18.7
+  },
+  "views_by_format_pct": {
+    "multi_photo": 61.9,
+    "reel": 21.5,
+    "photo": 14.4,
+    "link": 2.1
+  },
+  "views_by_source_pct": {
+    "feed": 78.9,
+    "own_page": 11.2,
+    "reels_tab": 3.0,
+    "other": 6.8
+  },
+  "engagement_breakdown": {
+    "reactions": 479,
+    "comments": 23,
+    "shares": 26
+  },
+  "posts_in_period": [
+    {"date": "2026-11-27", "title": "Vi mot DBSCL phat trien ben vung", "views": 17990, "reach": 9118, "engagement": 2811, "new_follows": 5},
+    {"date": "2026-12-01", "title": "Dong hanh ha tang the thao", "views": 6555, "reach": 3219, "engagement": 362, "new_follows": 4},
+    {"date": "2026-11-17", "title": "Phu kien PVC-U PN9 PN12", "views": 2342, "reach": 1264, "engagement": 125, "new_follows": 1},
+    {"date": "2026-12-09", "title": "Ong PP-R va PP-R khang UV", "views": 1912, "reach": 1182, "engagement": 88, "new_follows": 0},
+    {"date": "2026-12-11", "title": "Phu tung PVC-U co lon", "views": 1357, "reach": 819, "engagement": 96, "new_follows": 1},
+    {"date": "2026-11-20", "title": "Tri an 20/11", "views": 1243, "reach": 639, "engagement": 67, "new_follows": 0},
+    {"date": "2026-11-24", "title": "Ngay Van hoa Viet Nam", "views": 907, "reach": 430, "engagement": 36, "new_follows": 0}
+  ],
+  "audience_lifetime": {
+    "age_pct": {"25-34": 34.4, "35-44": 23.3, "18-24": 19.9, "45-54": 12.6, "55-64": 6.2, "65+": 3.6},
+    "gender_estimate": {"male_pct": 67, "female_pct": 33, "note": "estimated from chart bar length by user, not exact"},
+    "country_pct": {"Vietnam": 84.1, "Qatar": 5.4, "Philippines": 3.6, "Cambodia": 2.4, "China": 1.6},
+    "city_pct": {"Ho Chi Minh City": 62.3, "Hanoi": 11.2, "Da Nang": 6.6, "Ben Luc": 3.5}
+  },
+  "messaging": {
+    "conversations": 6,
+    "new_contacts_breakdown": {"paid_ads": 2, "organic": 4},
+    "response_rate_pct": 66.67,
+    "response_time": "2h52m",
+    "leads_recorded": 0
+  }
+}
